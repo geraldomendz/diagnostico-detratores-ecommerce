@@ -1,0 +1,30 @@
+# Ambiente Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Segredos e configurações locais
+.env
+
+# Dados brutos do Kaggle e cache local da LLM (não versionar)
+data/raw/*.csv
+data/cache/*
+!data/raw/.gitkeep
+!data/cache/.gitkeep
+
+# Power BI arquivos temporários e exports pesados
+*.tmp
+~$*
+
+# Sistema operacional e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Customizações locais de agente e controle interno de sessões (fora do GitHub público)
+.agents/
+AGENTS.md
+docs/
